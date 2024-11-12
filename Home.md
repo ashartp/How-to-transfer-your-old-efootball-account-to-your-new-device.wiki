@@ -15,8 +15,8 @@ follow the below steps to check your account is linked or not.
 2. Goto **Settings**.
 3. Press **Extras**>**User Information**>**Link Data**
 4. Check for green tick after **Link your account with konami ID**
-5. If not goto section 2 [Link Your Old Account with Konami ID](#Link-your-old-account-with-konami-ID)
-6. If linked goto section 3 [Install eFootball App on Your New Device](#Install-eFootball-App-on-Your-New-Device)
+5. If not goto section 2 [Link Your Old Account with Konami ID](#Link-your-old-account-with-konami-ID) to link your data.
+6. If linked goto section 3 [Install eFootball App on Your New Device](#Install-eFootball-App-on-Your-New-Device).
 ## 2. Link Your Old Account with Konami ID
 To link your old account on your new device first you have to link your old account with Konami ID.
 Follow the below steps for linking,
