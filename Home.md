@@ -33,12 +33,12 @@ To transfer the data, you need to install eFootball app on your new mobile devic
 2. **Search** eFootball on search bar.
 3. Press **Install**.
 ## 4. Link Old Account to New Device
-For linking old eootball account to your new device,
-1. **Open** eootball app on your new device.
+For linking old eFootball account to your new device,
+1. **Open** eFootball app on your new device.
 2. On title page, **Press** the three dots at right bottom corner.
-3. **Press** link data.
+3. Press **link data**.
 4. You will be redirected to login page.
 5. **Enter** your email ID and password which created earlier.
-6. **Press** link data.
+6. Press **link data**.
 7. Redirect back to eFootball app.
 8. A popup show **you are successfully transferred your eFootball account**. 
